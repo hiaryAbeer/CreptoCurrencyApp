@@ -35,7 +35,7 @@ fun CoinListItem(coin: Coin, onItemClick: (Coin) -> Unit) {
 
         Text(
             text = if (coin.isActive == true) "Active" else "Inactive",
-            color = if (coin.isActive == true) Color.Green else Color.Red,
+            color = if (coin.isActive == true) MaterialTheme.colors.primary else Color.Red,
             fontStyle = FontStyle.Italic,
             textAlign = TextAlign.End,
             style = MaterialTheme.typography.body2,

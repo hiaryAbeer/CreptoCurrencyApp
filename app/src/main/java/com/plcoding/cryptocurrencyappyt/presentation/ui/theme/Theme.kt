@@ -9,16 +9,28 @@ import androidx.compose.ui.graphics.Color
 
 private val DarkColorPalette = darkColors(
     primary = ColorPrimary,
-    background = DarkGray,
+    primaryVariant = ColorSecondary,
+    secondary = ColorAccent,
+    background = DarkBackground,
+    surface = DarkSurface,
     onBackground = TextWhite,
-    onPrimary = DarkGray
+    onSurface = TextWhite,
+    onPrimary = TextWhite,
+    error = ColorError,
+    onError = TextWhite
 )
 
 private val LightColorPalette = lightColors(
     primary = ColorPrimary,
+    primaryVariant = ColorSecondary,
+    secondary = ColorAccent,
     background = Color.White,
-    onBackground = MediumGray,
-    onPrimary = DarkGray
+    surface = Color(0xFFF8FAFC),
+    onBackground = Color(0xFF1F2937),
+    onSurface = Color(0xFF1F2937),
+    onPrimary = TextWhite,
+    error = ColorError,
+    onError = TextWhite
 )
 
 @Composable
